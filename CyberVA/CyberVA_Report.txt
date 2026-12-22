@@ -1,0 +1,236 @@
+======================================================================
+        CyberVA Vulnerability Assessment Report
+======================================================================
+
+Target : 192.168.56.107
+
+EXECUTIVE SUMMARY
+----------------------------------------------------------------------
+This assessment was performed using open-source security tools.
+The objective was to identify exposed services,
+technologies and potential security vulnerabilities.
+
+======================================================================
+1. ENUMERATION
+======================================================================
+
+Port       : 21
+Service    : ftp
+Version    : vsftpd 2.3.4
+----------------------------------------------------------------------
+Port       : 22
+Service    : ssh
+Version    : OpenSSH 4.7p1 Debian 8ubuntu1 (protocol 2.0)
+----------------------------------------------------------------------
+Port       : 23
+Service    : telnet
+Version    : Linux telnetd
+----------------------------------------------------------------------
+Port       : 25
+Service    : smtp
+Version    : Postfix smtpd
+----------------------------------------------------------------------
+Port       : 80
+Service    : http
+Version    : Apache httpd 2.2.8 ((Ubuntu) DAV/2)
+----------------------------------------------------------------------
+Port       : 111
+Service    : rpcbind
+Version    : 2 (RPC #100000)
+----------------------------------------------------------------------
+Port       : 139
+Service    : netbios-ssn
+Version    : Samba smbd 3.X - 4.X (workgroup: WORKGROUP)
+----------------------------------------------------------------------
+Port       : 445
+Service    : netbios-ssn
+Version    : Samba smbd 3.X - 4.X (workgroup: WORKGROUP)
+----------------------------------------------------------------------
+Port       : 512
+Service    : exec
+Version    : netkit-rsh rexecd
+----------------------------------------------------------------------
+Port       : 514
+Service    : shell
+Version    : Netkit rshd
+----------------------------------------------------------------------
+Port       : 1099
+Service    : java-rmi
+Version    : GNU Classpath grmiregistry
+----------------------------------------------------------------------
+Port       : 1524
+Service    : bindshell
+Version    : Metasploitable root shell
+----------------------------------------------------------------------
+Port       : 2049
+Service    : nfs
+Version    : 2-4 (RPC #100003)
+----------------------------------------------------------------------
+Port       : 2121
+Service    : ftp
+Version    : ProFTPD 1.3.1
+----------------------------------------------------------------------
+Port       : 3306
+Service    : mysql
+Version    : MySQL 5.0.51a-3ubuntu5
+----------------------------------------------------------------------
+Port       : 5432
+Service    : postgresql
+Version    : PostgreSQL DB 8.3.0 - 8.3.7
+----------------------------------------------------------------------
+Port       : 5900
+Service    : vnc
+Version    : VNC (protocol 3.3)
+----------------------------------------------------------------------
+Port       : 6000
+Service    : X11
+Version    : (access denied)
+----------------------------------------------------------------------
+Port       : 6667
+Service    : irc
+Version    : UnrealIRCd
+----------------------------------------------------------------------
+Port       : 8009
+Service    : ajp13
+Version    : Apache Jserv (Protocol v1.3)
+----------------------------------------------------------------------
+Port       : 8180
+Service    : http
+Version    : Apache Tomcat/Coyote JSP engine 1.1
+----------------------------------------------------------------------
+
+======================================================================
+2. TECHNOLOGY DETECTION
+======================================================================
+
+- [1mApache[0m[[1m[32m2.2.8[0m
+
+======================================================================
+3. WEB SERVER ANALYSIS
+======================================================================
+
+• + /: Retrieved x-powered-by header: PHP/5.2.4-2ubuntu5.10.
+• + /index: Apache mod_negotiation is enabled with MultiViews, which allows attackers to easily brute force file names. The following alternatives for 'index' were found: index.php. See: http://www.wisec.it/sectou.php?id=4698ebdc59d15,https://exchange.xforce.ibmcloud.com/vulnerabilities/8275
+• + /: HTTP TRACE method is active which suggests the host is vulnerable to XST. See: https://owasp.org/www-community/attacks/Cross_Site_Tracing
+• + /phpinfo.php: Output from the phpinfo() function was found.
+• + /doc/: Directory indexing found.
+• + /phpMyAdmin/changelog.php: phpMyAdmin is for managing MySQL databases, and should be protected or limited to authorized hosts.
+• + /#wp-config.php#: #wp-config.php# file found. This file contains the credentials.
+
+======================================================================
+4. CONFIRMED VULNERABILITIES
+======================================================================
+
+Finding 1
+----------------------------------------------------------------------
+Title          : CVE-2012-1823
+CVE ID         : CVE-2012-1823
+Severity       : High
+
+Evidence:
+  • [CVE-2012-1823] [http] [high] http://192.168.56.107/index.php?-d+allow_url_include%3don+-d+auto_prepend_file%3dphp%3a//input
+
+Recommendation : Update the affected software or apply the latest security patches.
+----------------------------------------------------------------------
+
+Finding 2
+----------------------------------------------------------------------
+Title          : vnc-default-login
+CVE ID         : N/A
+Severity       : High
+
+Evidence:
+  • [vnc-default-login] [javascript] [high] 192.168.56.107:5900 [FQDN="192.168.56.107",Host="192.168.56.107",Hostname="192.168.56.107:5900",Port="5900",passwords="password123"]
+
+Recommendation : Update the affected software or apply the latest security patches.
+----------------------------------------------------------------------
+
+Finding 3
+----------------------------------------------------------------------
+Title          : CVE-2026-4480:version
+CVE ID         : CVE-2026-4480:version
+Severity       : Critical
+
+Evidence:
+  • [CVE-2026-4480:version] [javascript] [critical] 192.168.56.107:445 ["3.0.20"]
+
+Recommendation : Update the affected software or apply the latest security patches.
+----------------------------------------------------------------------
+
+Finding 4
+----------------------------------------------------------------------
+Title          : pgsql-default-db
+CVE ID         : N/A
+Severity       : High
+
+Evidence:
+  • [pgsql-default-db] [javascript] [high] 192.168.56.107:5432 [FQDN="192.168.56.107",Host="192.168.56.107",Hostname="192.168.56.107:5432",Port="5432",database="postgres",password="",usernames="postgres"]
+
+Recommendation : Update the affected software or apply the latest security patches.
+----------------------------------------------------------------------
+
+Finding 5
+----------------------------------------------------------------------
+Title          : postgres-default-logins
+CVE ID         : N/A
+Severity       : High
+
+Evidence:
+  • [postgres-default-logins] [javascript] [high] 192.168.56.107:5432 [FQDN="192.168.56.107",Host="192.168.56.107",Hostname="192.168.56.107:5432",Port="5432",passwords="postgres",usernames="postgres"]
+
+Recommendation : Update the affected software or apply the latest security patches.
+----------------------------------------------------------------------
+
+Finding 6
+----------------------------------------------------------------------
+Title          : CVE-2004-2687
+CVE ID         : CVE-2004-2687
+Severity       : High
+
+Evidence:
+  • [CVE-2004-2687] [tcp] [high] 192.168.56.107:3632
+
+Recommendation : Update the affected software or apply the latest security patches.
+----------------------------------------------------------------------
+
+Finding 7
+----------------------------------------------------------------------
+Title          : CVE-2020-1938
+CVE ID         : CVE-2020-1938
+Severity       : Critical
+
+Evidence:
+  • [CVE-2020-1938] [tcp] [critical] 192.168.56.107:8009
+
+Recommendation : Update the affected software or apply the latest security patches.
+----------------------------------------------------------------------
+
+Finding 8
+----------------------------------------------------------------------
+Title          : CVE-2021-30047:version
+CVE ID         : CVE-2021-30047:version
+Severity       : High
+
+Evidence:
+  • [CVE-2021-30047:version] [tcp] [high] 192.168.56.107:21 ["2.3.4"]
+
+Recommendation : Update the affected software or apply the latest security patches.
+----------------------------------------------------------------------
+
+======================================================================
+5. GENERAL RECOMMENDATIONS
+======================================================================
+
+- Keep the operating system and installed software updated.
+- Apply the latest security patches.
+- Disable unnecessary services and ports.
+- Remove default credentials.
+- Enable HTTP security headers.
+- Restrict access to sensitive files and directories.
+- Perform regular vulnerability assessments.
+
+======================================================================
+6. CONCLUSION
+======================================================================
+
+CyberVA successfully performed enumeration, technology detection, web server analysis and vulnerability assessment using integrated open-source security tools. The identified vulnerabilities should be reviewed and appropriate remediation measures should be implemented to improve the overall security posture of the target system.
