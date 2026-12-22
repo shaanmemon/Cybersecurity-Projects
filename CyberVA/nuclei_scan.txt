@@ -1,0 +1,21 @@
+[CVE-2012-1823] [http] [high] http://192.168.56.107/index.php?-d+allow_url_include%3don+-d+auto_prepend_file%3dphp%3a//input
+[vnc-default-login] [javascript] [high] 192.168.56.107:5900 [FQDN="192.168.56.107",Host="192.168.56.107",Hostname="192.168.56.107:5900",Port="5900",passwords="password123"]
+[vnc-default-login] [javascript] [high] 192.168.56.107:5900 [FQDN="192.168.56.107",Host="192.168.56.107",Hostname="192.168.56.107:5900",Port="5900",passwords="password"]
+[CVE-2026-4480:version] [javascript] [critical] 192.168.56.107:445 ["3.0.20"]
+[pgsql-default-db] [javascript] [high] 192.168.56.107:5432 [FQDN="192.168.56.107",Host="192.168.56.107",Hostname="192.168.56.107:5432",Port="5432",database="postgres",password="",usernames="postgres"]
+[pgsql-default-db] [javascript] [high] 192.168.56.107:5432 [FQDN="192.168.56.107",Host="192.168.56.107",Hostname="192.168.56.107:5432",Port="5432",database="postgres",password="postgres",usernames="postgres"]
+[pgsql-default-db] [javascript] [high] 192.168.56.107:5432 [FQDN="192.168.56.107",Host="192.168.56.107",Hostname="192.168.56.107:5432",Port="5432",database="template1",password="postgres",usernames="postgres"]
+[postgres-default-logins] [javascript] [high] 192.168.56.107:5432 [FQDN="192.168.56.107",Host="192.168.56.107",Hostname="192.168.56.107:5432",Port="5432",passwords="postgres",usernames="postgres"]
+[pgsql-default-db] [javascript] [high] 192.168.56.107:5432 [FQDN="192.168.56.107",Host="192.168.56.107",Hostname="192.168.56.107:5432",Port="5432",database="template1",password="",usernames="postgres"]
+[CVE-2004-2687] [tcp] [high] 192.168.56.107:3632
+[CVE-2020-1938] [tcp] [critical] 192.168.56.107:8009
+[CVE-2021-30047:version] [tcp] [high] 192.168.56.107:21 ["2.3.4"]
+[ftp-weak-credentials] [tcp] [high] 192.168.56.107:21 [password="123456",username="ftp"]
+[ftp-weak-credentials] [tcp] [high] 192.168.56.107:21 [password="password",username="ftp"]
+[ftp-weak-credentials] [tcp] [high] 192.168.56.107:21 [password="toor",username="ftp"]
+[ftp-weak-credentials] [tcp] [high] 192.168.56.107:21 [password="nas",username="ftp"]
+[pgsql-empty-password] [javascript] [critical] 192.168.56.107:5432
+[ftp-weak-credentials] [tcp] [high] 192.168.56.107:21 [password="pass1",username="ftp"]
+[ftp-weak-credentials] [tcp] [high] 192.168.56.107:21 [password="stingray",username="ftp"]
+[ftp-weak-credentials] [tcp] [high] 192.168.56.107:21 [password="guest",username="ftp"]
+[ftp-weak-credentials] [tcp] [high] 192.168.56.107:21 [password="default",username="ftp"]
