@@ -34,7 +34,8 @@ Each project has a dedicated folder containing relevant materials, such as:
 
 ## Areas of Interest
 
-Offensive Security • Defensive Security • Vulnerability Assessment • Security Operations • Digital Forensics • Network Security • Cloud Security
+Offensive Security • Defensive Security • Vulnerability Assessment • Security Operations • Digital Forensics 
+• Network Security • Cloud Security
 
 ## About
 
