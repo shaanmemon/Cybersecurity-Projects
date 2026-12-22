@@ -30,7 +30,7 @@ Each project has a dedicated folder containing relevant materials, such as:
 - **README.md** – Project overview, objectives, tools, features and key learnings.
 - **Documentation.pdf** – Detailed technical report with implementation steps and screenshots.
 - **Source Code** – Scripts and implementation files, wherever available.
-- **Additional Files** – Supporting resources, configurations, logs and other project-related materials.
+- **Spare Files** – Supporting resources, configurations, logs and other project-related materials.
 
 ## Areas of Interest
 
