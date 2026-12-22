@@ -49,7 +49,7 @@ The assessment identified multiple security weaknesses, including known CVEs, de
 
 The detailed project report covers the methodology, implementation, testing, findings, challenges, and learning outcomes.
 
-[View Detailed Project Documentation](Documentation.pdf)
+[View Detailed Project Documentation](CyberVa-Documentation.pdf)
 
 ## Future Scope
 
