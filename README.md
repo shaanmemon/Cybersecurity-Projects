@@ -17,7 +17,7 @@ A collection of 12 projects exploring different areas of cybersecurity:
 | SuricataShield – IDS/IPS Deployment | Network Security |
 | CryptoVault – Security Toolkit | Cryptography & PKI |
 | ByteEagle – Linux Penetration Testing | Linux Security |
-| Web Application Penetration Testing & Security Assessment | Web Application Security |
+| WebPentest | Web Application Security |
 | M57-JEAN – Chain of Custody | Digital Forensics |
 | DVWA Exploitation | Web Application Security |
 | ISpy – Port Scanner | Network Reconnaissance |
