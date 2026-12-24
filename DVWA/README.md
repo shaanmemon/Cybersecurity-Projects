@@ -93,11 +93,12 @@ Analyzed the potential security impact of each finding, captured screenshots and
 ## 📂 Project Structure
 
 ```text
-DVWA-Security-Assessment/
+DVWA/
 ├── Documentation/
-│   └── DVWA-Project-Report.pdf
-    └── (Optional, if uploaded separately)
-```
+│   └── DVWA-Documentation.pdf
+├── Presentation/
+│   └── DVWA-Presentation.pptx
+└── README.md
 
 ## 🚀 Future Scope
 
