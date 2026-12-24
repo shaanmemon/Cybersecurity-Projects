@@ -1,49 +1,33 @@
-# Cyber Aware India – Think. Verify. Protect.
+# Cyber Aware India – Awareness Session
 
 ## Overview
 
-Cyber Aware India was a small cybersecurity awareness project completed as part of the LabMentix Cybersecurity Training Program.
+A small online cybersecurity awareness activity completed as part of the LabMentix internship.
 
-The project involved preparing a presentation in English, Hindi, and Marathi covering common online scams and basic digital safety practices.
+A presentation titled **Cyber Aware India – Think. Verify. Protect.** was prepared in English, Hindi, and Marathi and shared with a small group of approximately 5–6 known participants through Google Meet.
 
-A small online session was conducted through Google Meet with approximately 5–6 known participants, where the presentation was shared and the topics were explained.
-
-## Topics Covered
+## Topics
 
 - Phishing and suspicious links
-- UPI and QR code fraud
-- OTP scams and fake customer support
-- Password security and multi-factor authentication
+- UPI and OTP-related scams
+- Password and account safety
 - Social media safety
-- Fake job offers, shopping scams, and investment fraud
-- Basic digital safety practices
-- Reporting cyber fraud in India
+- Common online fraud
+- Cybercrime reporting in India
 
 ## Languages
 
-- English
-- Hindi
-- Marathi
+English, Hindi and Marathi.
 
 ## Tools Used
 
-- Microsoft PowerPoint – Presentation preparation
-- Google Meet – Online session
-- Web Browser – Research and reference material
+- Microsoft PowerPoint
+- Google Meet
 
-## Project Activity
+## Files
 
-1. Selected common online safety topics.
-2. Prepared a trilingual awareness presentation.
-3. Conducted a small online session through Google Meet.
-4. Explained common scams and basic safety precautions.
-5. Included a short quiz and information about India's cybercrime reporting channels.
-6. Captured screenshots for project documentation.
-
-## Project Files
-
-- `Documentation/` – Detailed project report.
-- `Presentation/` – Cyber Aware India presentation.
+- `Documentation/` – Project report.
+- `Presentation/` – Awareness presentation.
 
 ## Note
 
