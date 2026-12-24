@@ -21,7 +21,7 @@ A collection of 12 projects exploring different areas of cybersecurity:
 | M57-JEAN – Chain of Custody | Digital Forensics |
 | DVWA Exploitation | Web Application Security |
 | ISpy – Port Scanner | Network Reconnaissance |
-| Cyber Aware India | Cybersecurity Awareness |
+
 
 ## What's Inside?
 
