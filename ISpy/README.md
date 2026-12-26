@@ -52,6 +52,7 @@ The testing demonstrated:
 - `Source-Code/` – Python source code.
 - `Application/` – Packaged Windows executable.
 - `Documentation/` – Detailed project report.
+- `Visual Demonstration/` – Demonstration.
 
 ## Running the Application
 
