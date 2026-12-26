@@ -6,7 +6,7 @@ I'm an **Aspiring Cybersecurity Professional** interested in offensive and defen
 
 ## Projects
 
-A collection of 12 projects exploring different areas of cybersecurity:
+A collection of projects exploring different areas of cybersecurity:
 
 | Project | Focus Area |
 |---|---|
